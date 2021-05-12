@@ -1,6 +1,8 @@
-Welcome to the mini-keyz wiki!
+# Welcome to the mini-keyz wiki!
 
 The wiki is pending ... loading ... 
 
+## Whats is Mini-Keyz ?
 
-[Data organization](https://github.com/Mth0158/mini-keyz/wiki/Data-organization)
+## Data organization
+
