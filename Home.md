@@ -1,4 +1,4 @@
-# Welcome to the mini-keyz wiki!
+`KeyzLogo`
 
 The wiki is pending ... loading ... 
 
