@@ -27,7 +27,8 @@ In order to make our code more human-readable we use the following naming patter
     * **per_year:** yearly financial flow
     * **per_month:** monthly financial flow
 <br>
-Some examples here:
+<u>Some examples here:</u>
+
 * **house_first_works_amount**
     * typology (house) => house financial flow
     * name (first_works) => potential works to be done when buying the house
