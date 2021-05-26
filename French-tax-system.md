@@ -19,12 +19,18 @@ Réel / Forfait
 
 Property income is most of the time only composed of collected rent
 
-| Status  | Options  | Regimen  | Property taxable income calculation method | Comments  | 
-|---|---|---|---|---|
-| Location vide  |  x | Forfait  | Applies a 30% deduction on your property income | Only available if rent per year is inferior to €15.000 |
-| Location vide  |  x | Réel  |   |   |
-| Location meublé non professionnelle (LMNP)  | x  |  Forfait |  Applies a 50% deduction on your property income | Only available if rent per year is inferior to €72.600 |
-|  Location meublé non professionnelle (LMNP) |  x |  Réel |   |  |
+| Status  | Options  | Regimen  | Property taxable income calculation method | Fiscal advantage|Comments  | 
+|---|---|---|---|---|---|
+| Location vide  |  x | Forfait  | Applies a 30% deduction on your property income | x|Only available if rent per year is inferior to €15.000 |
+| Location vide  |  x | Réel  |   |   ||
+| Location meublé non professionnelle (LMNP)  | x  |  Forfait |  Applies a 50% deduction on your property income | x|Only available if rent per year is inferior to €72.600 |
+|  Location meublé non professionnelle (LMNP) |  x |  Réel |   |  ||
+|Pinel|6 ans|Forfait|Applies a 30% deduction on your property income|||
+|Pinel|6 ans|Réel||||
+|Pinel|9 ans|Forfait|Applies a 30% deduction on your property income|||
+|Pinel|9 ans|Réel||||
+|Pinel|12 ans|Forfait|Applies a 30% deduction on your property income|||
+|Pinel|12 ans|Réel||||
 
 <u>Tips:</u>
 - Fiscal regimen "Forfait" can be called "Micro-foncier" because it is only available for 'small' investments
