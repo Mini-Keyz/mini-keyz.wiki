@@ -17,16 +17,21 @@ Vide LMP LMNP Pinel DeNormandie
 (opt) Pinel 6 9 12 ans  
 Réel / Forfait
 
-| Status  | Options  | Regimen  | Calculation method | Comments  | 
+Property income is most of the time only composed of collected rent
+
+| Status  | Options  | Regimen  | Property taxable income calculation method | Comments  | 
 |---|---|---|---|---|
-| Location vide  |  x | Forfait  |   | Only available if related rent per year is inferior to €15.000 |
+| Location vide  |  x | Forfait  | Applies a 30% deduction on your property income | Only available if rent per year is inferior to €15.000 |
 | Location vide  |  x | Réel  |   |   |
-|   |   |   |   |  |
-|   |   |   |   |  |
+| Location meublé non professionnelle (LMNP)  | x  |  Forfait |  Applies a 50% deduction on your property income | Only available if rent per year is inferior to €72.600 |
+|  Location meublé non professionnelle (LMNP) |  x |  Réel |   |  |
 
 <u>Tips:</u>
 - Fiscal regimen "Forfait" can be called "Micro-foncier" because it is only available for 'small' investments
-- Fiscal regimen "Réel" can be called "BIC" which stands for "Bénéfices Industries et Commerciaux" since the fiscal calculations methods are similar to those used in businesses in France
+- Fiscal regimen "Réel" can be called "BIC" which stands for "Bénéfices Industriels et Commerciaux" since the fiscal calculations methods are similar to those used in businesses in France
 
 ## Some real life examples
 
+
+## Sources (mainly in French)
+* [PAP Bailleur](https://www.pap.fr/bailleur)
