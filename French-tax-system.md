@@ -41,3 +41,4 @@ Property income is most of the time only composed of collected rent
 
 ## Sources (mainly in French)
 * [PAP Bailleur](https://www.pap.fr/bailleur)
+* [Service Public](https://www.service-public.fr/particuliers/vosdroits/F34328)
