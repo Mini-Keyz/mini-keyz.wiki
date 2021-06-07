@@ -4,7 +4,17 @@ The French people love to create over-complex systems to fed their bureaucrats, 
 
 ## Calculating the income tax in France
 
+### Basic rule
 Long Lorem ipsum
+
+### Number of fiscal parts
+
+||Children in alternate custody|0|1|2|3|
+|---|---|---|---|---|---|
+|Dependent children|0|+0|+.25|+0.5|+1|
+|Dependent children|1|+0.5|+0.75|+1.25|+1.75|
+|Dependent children|2|+1|+1.5|+2|+2.5|
+|Dependent children|3|+2|+2.5|+3|+3.5|
 
 ## How to integrate property income into other incomes before calculating the final income tax paid?
 
