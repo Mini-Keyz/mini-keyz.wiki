@@ -52,3 +52,6 @@ Property income is most of the time only composed of collected rent
 ## Sources (mainly in French)
 * [PAP Bailleur](https://www.pap.fr/bailleur)
 * [Service Public](https://www.service-public.fr/particuliers/vosdroits/F34328)
+
+Fiscal nb parts
+* [Nb parts mark-up depending on marital status](https://www.toutsurmesfinances.com/impots/case-t-de-la-declaration-de-revenus-une-demi-part-fiscale-pour-le-parent-isole.html)
