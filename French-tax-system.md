@@ -55,3 +55,4 @@ Property income is most of the time only composed of collected rent
 
 Fiscal nb parts
 * [Nb parts mark-up depending on marital status](https://www.toutsurmesfinances.com/impots/case-t-de-la-declaration-de-revenus-une-demi-part-fiscale-pour-le-parent-isole.html)
+* [Nb fiscal parts for single person household](https://www.service-public.fr/particuliers/vosdroits/F35120)
